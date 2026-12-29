@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.idea/
+*.db
+*.log
+.env
+*.tsbuildinfo
+prints/
+*.zip
+frontend/.env.local
